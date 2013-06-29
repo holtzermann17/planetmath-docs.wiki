@@ -64,7 +64,7 @@ _NB_: `4000` Good Patrons and `100` students per month does not seem _entirely_ 
 
 _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project or adding some other business model, see Reflections below.  Furthermore, it seems somewhat unlikely that there would really be demand for 200 classes (= `2000` students) -- although that's not certainly not impossible, either (there were 2000 students at my high school!).  Presumably, if we were operating at this level of revenue, we would run somewhat fewer classes, and do things like upgrade the hardware, sponsor some paid content work, and start to invest in research - see Joe's draft of a [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf).  
 
- - we would add 30 more course outlines and run 4 sections of each class in parallel.
+ - we would add 30 more course outlines and run up to 4 sections of each class in parallel.
 
  - This would enable us to upgrade the software to include pretty
    much all of the requests from the Planetary tracker.

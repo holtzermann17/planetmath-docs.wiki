@@ -68,7 +68,7 @@ _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in w
  - This would enable us to upgrade the software to include pretty
    much all of the requests from the Planetary tracker.
 
-> Of course, if we manage to get half a million coming in directly from users/clients, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`→`$500K` transition could work.
+> Of course, if we manage to get half a million coming in directly from users/clients, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`→`$500K` transition could work: as noted above, presumably it would involve implementing and running an additional business model.
 
 **For $5000000 we can run 2000 classes and do 2000 person months of development work.**
 
@@ -100,7 +100,4 @@ work for these rates.
 
 4. It assumes that there is actually a demand for these services.
 
-5. It _does not_ deal with other potential business models, like
-paid tutoring, mathematical consulting, and software/systems
-consulting.  We should expand the model to include these at some
-point.
+5. It _does not_ deal with other potential business models, like *paid tutoring*, *print-on-demand publication*, *mathematical consulting*, and *software/systems consulting*.  We should expand the model to include these at some point, and it would probably be necessary if we're going to get to the more highly "scaled" levels of revenue.

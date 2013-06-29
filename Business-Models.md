@@ -63,12 +63,12 @@ _NB_: 4000 Good Patrons and 100 students per month does not seem _entirely_ unre
 
 _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project or adding some other business model, see Reflections below.  Furthermore, it seems unlikely that there would really be demand for 200 classes.  Presumably, if we were at this level of revenue, we would run fewer classes, and upgrade the hardware, sponsor paid content work, and start to invest in research - see Joe's draft of a [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf).  
 
-> Of course, if we _did_ manage to get half a million coming in directly from users, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`/`$500K` transition could work.
-
  - we would add 30 more course outlines and run 4 sections of each class in parallel.
 
  - This would enable us to upgrade the software to include pretty
    much all of the requests from the Planetary tracker.
+
+> Of course, if we _did_ manage to get half a million coming in directly from users, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`/`$500K` transition could work.
 
 **For $5000000 we can run 2000 classes and do 2000 person months of development work.**
 

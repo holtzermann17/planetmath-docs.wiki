@@ -49,17 +49,19 @@ Scaling up
 
 **For $50000 we can run 20 classes and do 20 person months of development work.**
 
-_NB_: 4000 Good Patrons and 100 students per month does not seem _entirely_ unrealistic, although it would definitely require us to be delivering some nice products and services!
+_NB_: 4000 Good Patrons and 100 students per month does not seem _entirely_ unrealistic, although it would definitely require us to be delivering some nice products and services!  
 
  - We would have a class for the 20 most popular PlanetMath Outlines 
    (See https://github.com/holtzermann17/planetmath-docs/issues/59)
 
  - This would enable us to upgrade the software to include the
    top 10 features in the Planetary tracker.
+
+> _NB._: The other option is to get some _investment_ that will get us to the `$50K` mark - at which point we would want to talk about _ROI_.  I think the key feature of ROI is simply that it would help us get from the `$50K` level to the `$500K` and `$5M` levels described below.
    
 **For $500000 we can run 200 classes and 200 person months of development work.**
 
-_NB_:  It seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project (or perhaps by adding some other business model, see Reflections below).  Furthermore, it seems unlikely that there would really be demand for 200 classes.  Presumably, if we were at this level of revenue, we would run fewer classes, and upgrade the hardware, sponsor paid content work, and start to invest in research - see Joe's draft of a [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf). 
+_NB_:  It seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project (or perhaps by adding some other business model, see Reflections below).  Furthermore, it seems unlikely that there would really be demand for 200 classes.  Presumably, if we were at this level of revenue, we would run fewer classes, and upgrade the hardware, sponsor paid content work, and start to invest in research - see Joe's draft of a [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf).  Of course, if we _did_ manage to get half a million coming in directly from users, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`/`$500K` transition could work.
 
  - we would add 30 more course outlines and run 4 sections of each class in parallel.
 

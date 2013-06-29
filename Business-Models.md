@@ -71,8 +71,8 @@ Scaling up
    the Planetary tracker, we could hire a full time administrator
    to keep things in good working order, and put money into pure
    research, sponsoring 10 or so Ph. D. students or postdocs to
-   do research relevant to PlanetMath's mission (see Joe's
-   Research Prospectus)
+   do research relevant to PlanetMath's mission (see Joe's draft of a
+   [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf))
 
 Reflections
 ===========

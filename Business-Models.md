@@ -87,11 +87,11 @@ paid content work earlier in the "scaling up" outline.
 2. It assumes that we can find teachers and developers willing to
 work for these rates.
 
- - We will hopefully continue to find volunteers who are willing to work for _less_ than these rates.  We will have to consider how volunteers and paid staff will relate.  It's probably safe to assume that volunteers are students or interested in working on student-level research/development projects, so they may consider "publication" to be a valuable reward.
+3. We will hopefully continue to find volunteers who are willing to work for _less_ than these rates.  We will have to consider how volunteers and paid staff will relate.  It's probably safe to assume that volunteers are students or interested in working on student-level research/development projects, so they may consider "publication" to be a valuable reward.
 
-3. It assumes that there is actually a demand for these services.
+4. It assumes that there is actually a demand for these services.
 
-4. It _does not_ deal with other potential business models, like
+5. It _does not_ deal with other potential business models, like
 paid tutoring, mathematical consulting, and software/systems
 consulting.  We should expand the model to include these at some
 point.

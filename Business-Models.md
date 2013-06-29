@@ -20,6 +20,7 @@ PlanetMath - Business Model #2: Patronage
 Here's our pitch:
 
 > $5/month will buy you:
+> - An upgraded homepage, with your own blog and social network integration
 > - the ability to create private projects and articles on PlanetMath
 > - the ability to have your posts appear on the front page of PlanetMath by default
 > - the ability to vote on development priorities

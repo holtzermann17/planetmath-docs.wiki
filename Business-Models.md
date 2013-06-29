@@ -44,6 +44,7 @@ Scaling up
  _NB._ this is actually the "non-scaled" version of the model described above, running for two months back-to-back.  We can consider it to be a "baseline for survival", if we move beyond the purely volunteer-driven mode of production that we've been using so far.
 
  - In addition to _Engineering Calculus_, we would add an _Introduction to Discrete Math_.
+
  - This would enable us to upgrade the software to include everything from the "minimal plan" (or some equivalent amount of work later on).
 
 **For $50000 we can run 20 classes and do 20 person months of development work.**

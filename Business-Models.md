@@ -20,7 +20,7 @@ PlanetMath - Business Model #2: Patronage
 Here's our pitch:
 
 > $5/month will buy you:
-> - the ability to create private projects on PlanetMath
+> - the ability to create private projects and articles on PlanetMath
 > - the ability to have your posts appear on the front page of PlanetMath by default
 > - the ability to vote on development priorities
 > - the ability to vote in organizational polls (e.g. board elections)
@@ -49,7 +49,7 @@ Scaling up
 
 **For $50000 we can run 20 classes and do 20 person months of development work.**
 
-_NB_: 4000 Good Patrons and 100 students per month does not seem _entirely_ unrealistic, although it would definitely require us to be delivering some nice products and services!  
+_NB_: `4000` Good Patrons and `100` students per month does not seem _entirely_ unrealistic, although it would definitely require us to be delivering some nice products and services!  
 
  - We would have a class for the 20 most popular PlanetMath Outlines 
    (See https://github.com/holtzermann17/planetmath-docs/issues/59)

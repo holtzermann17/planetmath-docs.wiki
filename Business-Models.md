@@ -67,7 +67,7 @@ _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in w
  - we would add 30 more course outlines and run up to 4 sections of each class in parallel.
 
  - This would enable us to upgrade the software to include pretty
-   much all of the requests from the Planetary tracker.
+   much all of the requests from the Planetary tracker _and_ the [legacy PlanetMath feature requests](https://github.com/holtzermann17/planetmath-docs/issues/62).
 
 > Of course, if we manage to get half a million coming in directly from users/clients, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`→`$500K` transition could work: as noted above, presumably it would involve implementing and running an additional business model.
 

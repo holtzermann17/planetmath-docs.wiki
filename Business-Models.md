@@ -49,22 +49,22 @@ Scaling up
 
 **For $50000 we can run 20 classes and do 20 person months of development work.**
 
+_NB_: 4000 Good Patrons and 100 students per month does not seem _entirely_ unrealistic, although it would definitely require us to be delivering some nice products and services!
+
  - We would have a class for the 20 most popular PlanetMath Outlines 
    (See https://github.com/holtzermann17/planetmath-docs/issues/59)
 
  - This would enable us to upgrade the software to include the
    top 10 features in the Planetary tracker.
-
- - _NB_: 4000 Good Patrons and 100 students per month does not seem _entirely_ unrealistic, although it would definitely require us to be delivering some nice products and services!
    
 **For $500000 we can run 200 classes and 200 person months of development work.**
+
+_NB_:  It seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project (or perhaps by adding some other business model, see Reflections below).  Furthermore, it seems unlikely that there would really be demand for 200 classes.  Presumably, if we were at this level of revenue, we would run fewer classes, and upgrade the hardware, sponsor paid content work, and start to invest in research - see Joe's draft of a [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf). 
 
  - we would add 30 more course outlines and run 4 sections of each class in parallel.
 
  - This would enable us to upgrade the software to include pretty
    much all of the requests from the Planetary tracker.
-
- - _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project (or perhaps by adding some other business model, see Reflections below).  Furthermore, it seems unlikely that there would really be demand for 200 classes.  Presumably, if we were at this level of revenue, we would run fewer classes, and upgrade the hardware, sponsor paid content work, and start to invest in research - see Joe's draft of a [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf). 
 
 **For $5000000 we can run 2000 classes and do 2000 person months of development work.**
 
@@ -72,9 +72,9 @@ Scaling up
    would probably just stick with 200 classes per month, and pour more
    money into paid content work and hardware.
 
- - Assuming we had already cleared out all of the tickets from
+  - Furthermore, assuming we had already cleared out all of the tickets from
    the Planetary tracker, we could hire a full time administrator
-   to keep things in good working order, and put money into pure
+   to keep things in good working order, and pour money into applied
    research, sponsoring 10 or so Ph. D. students or postdocs to
    do research relevant to PlanetMath's mission (see Joe's draft of a
    [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf))

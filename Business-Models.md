@@ -72,7 +72,7 @@ _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in w
    would probably just stick with 200 classes per month, and pour more
    money into paid content work and hardware.
 
-  - Furthermore, assuming we had already cleared out all of the tickets from
+ - Further, assuming we had already cleared out all of the tickets from
    the Planetary tracker, we could hire a full time administrator
    to keep things in good working order, and pour money into applied
    research, sponsoring 10 or so Ph. D. students or postdocs to

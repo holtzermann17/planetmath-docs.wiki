@@ -41,7 +41,7 @@ Scaling up
 
 **For $5000 we can run 2 classes and do 2 person months of development work.** 
 
- _NB._ this is actually the "non-scaled" version of the model described above, running for two months back-to-back.  We can consider it to be a "baseline for survival", if we move beyond the purely volunteer-driven mode of production that we've been using so far.
+ _NB._ this is actually the "non-scaled" version of the model described above, running for two months back-to-back.  We can consider it to be a "baseline for survival", if we want (or need) to move beyond the purely volunteer-driven mode of production that we've been using so far.
 
  - In addition to _Engineering Calculus_, we would add an _Introduction to Discrete Math_.
 

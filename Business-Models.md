@@ -41,7 +41,7 @@ Scaling up
 
 **For $5000 we can run 2 classes and do 2 person months of development work.** 
 
- _NB._ this is actually the "non-scaled" version of the model described above.  We can consider it to be a "baseline for survival", if we move beyond the purely volunteer-driven mode of production that we've been using so far.
+ _NB._ this is actually the "non-scaled" version of the model described above, running for two months back-to-back.  We can consider it to be a "baseline for survival", if we move beyond the purely volunteer-driven mode of production that we've been using so far.
 
  - In addition to _Engineering Calculus_, we would add an _Introduction to Discrete Math_.
  - This would enable us to upgrade the software to include everything from the "minimal plan" (or some equivalent amount of work later on).
@@ -53,13 +53,16 @@ Scaling up
 
  - This would enable us to upgrade the software to include the
    top 10 features in the Planetary tracker.
+
+ - _NB_: 4000 Good Patrons and 100 students per month does not seem _entirely_ unrealistic, although it would definitely require us to be delivering some nice products and services!
    
 **For $500000 we can run 200 classes and 200 person months of development work.**
 
  - we would add 30 more course outlines and run 4 sections of each class in parallel.
- - NOTE: if demand for 200 classes doesn't materialize, we would run fewer classes, and upgrade the hardware or sponsor paid content work instead.
  - This would enable us to upgrade the software to include pretty
    much all of the requests from the Planetary tracker.
+ - _NB_: if demand for 200 classes doesn't materialize, we would run fewer classes, and upgrade the hardware or sponsor paid content work, or do some research instead - see Joe's draft of a
+   [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf).  In fact, it seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project (or perhaps by adding some other business model, see Reflections below).
 
 **For $5000000 we can run 2000 classes and do 2000 person months of development work.**
 

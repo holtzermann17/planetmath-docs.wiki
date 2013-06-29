@@ -68,7 +68,7 @@ _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in w
  - This would enable us to upgrade the software to include pretty
    much all of the requests from the Planetary tracker.
 
-> Of course, if we _did_ manage to get half a million coming in directly from users, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`→`$500K` transition could work.
+> Of course, if we manage to get half a million coming in directly from users/clients, we could use some of the surplus to pay dividends to investors.  If we want to work with investors, we should create a much more detailed treatment of how this potential `$50K`→`$500K` transition could work.
 
 **For $5000000 we can run 2000 classes and do 2000 person months of development work.**
 

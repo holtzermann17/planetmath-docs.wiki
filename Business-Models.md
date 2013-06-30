@@ -84,6 +84,8 @@ _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in w
    do research relevant to PlanetMath's mission (see Joe's draft of a
    [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf))
 
+> If we're talking seriously about ROI, we should go into a bit more detail about the possible revenue generating streams coming from the work outlined in that Prospectus.  Details to follow.
+
 Reflections
 ===========
 
@@ -106,4 +108,4 @@ work for these rates.
 Other models to look at
 =======================
 
-* http://interactyx.com/lms-pricing/
+* http://interactyx.com/lms-pricing/ - we could make a hosted instance at the University or School District level (etc.)

@@ -75,16 +75,14 @@ _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in w
 
  - Since 2000 classes per month is a pretty ridiculous number, we
    would probably just stick with 200 classes per month, and pour more
-   money into paid content work and hardware.
-
- - Further, assuming we had already cleared out all of the tickets from
-   the Planetary tracker, we could hire a full time administrator
-   to keep things in good working order, and pour money into applied
-   research, sponsoring 10 or so Ph. D. students or postdocs to
-   do research relevant to PlanetMath's mission (see Joe's draft of a
+   money into paid content work and hardware. Further, assuming we had
+   already cleared out all of the tickets from the Planetary tracker, we
+   could hire a full time administrator to keep things in good working order,
+   and pour some money into applied research, sponsoring 10 or so Ph. D. students
+   or postdocs to do research relevant to PlanetMath's mission (see Joe's draft of a
    [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf))
 
-> If we're talking seriously about ROI, we should go into a bit more detail about the possible revenue generating streams coming from the work outlined in that Prospectus.  Details to follow.
+> And, if we're talking seriously about ROI, we should go into a bit more detail about the possible revenue generating streams coming from the work outlined in that Prospectus.  Details to follow.
 
 Reflections
 ===========

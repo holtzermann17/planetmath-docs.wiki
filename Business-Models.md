@@ -60,7 +60,7 @@ _NB_: `4000` Good Patrons and `100` students per month does not seem _entirely_ 
 
 > _NB._: The other option is to get some _investment_ that will get us to the `$50K` mark - at which point we would want to talk about _ROI_.  I think the key feature of ROI is simply that it would help us get from the `$50K` level to the `$500K` and `$5M` levels described below.
    
-**For $500000 we can run 200 classes and 200 person months of development work.**
+**For $500000 we can run 200 classes and do 200 person months of development work.**
 
 _NB_:  It seems pretty unlikely that we'd get half a million dollars coming in without being part of a grant project or adding some other business model, see Reflections below.  Furthermore, it seems somewhat unlikely that there would really be demand for 200 classes (= `2000` students) -- although that's not certainly not impossible, either (there were 2000 students at my high school!).  Presumably, if we were operating at this level of revenue, we would run somewhat fewer classes, and do things like upgrade the hardware, sponsor some paid content work, and start to invest in research - see Joe's draft of a [PlanetMath.org Research Prospectus](http://metameso.org/~joe/math/papers.pdf).  
 

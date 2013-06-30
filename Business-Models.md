@@ -102,3 +102,8 @@ work for these rates.
 4. It assumes that there is actually a demand for these services.
 
 5. It _does not_ deal with other potential business models, like *paid tutoring*, *print-on-demand publication*, *mathematical consulting*, and *software/systems consulting*.  We should expand the model to include these at some point, and it would probably be necessary if we're going to get to the more highly "scaled" levels of revenue.
+
+Other models to look at
+=======================
+
+* http://interactyx.com/lms-pricing/

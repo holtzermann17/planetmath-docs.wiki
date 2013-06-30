@@ -5,7 +5,7 @@ Here's our pitch:
 
 > We have a great "Version 1.0" of Engineering Calculus that you attend for $5 per class.  If you buy a 10 session block of classes in advance, we'll discount that to $45.  This is considerably less than most calculus textbooks, and you get live help and a dedicated group of classmates.  You can always access the learning materials on PlanetMath for free.
 
-The class will have 10 meetings: Monday, Wednesday, and Friday at 6PM GMT, and will run for about a month.  Meetings will be conducted via Big Blue Button (a free/open source video conferencing system with an an integrated whiteboard).
+> The class will have 10 meetings: Monday, Wednesday, and Friday at 6PM GMT, and will run for about a month.  Meetings will be conducted via Big Blue Button (a free/open source video conferencing system with an an integrated whiteboard).
 
 **Key data**
 

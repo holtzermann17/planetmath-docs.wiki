@@ -51,7 +51,7 @@ Here's our pitch:
 
 - Projected revenue: `$10-30 per copy sold` 
 - Overhead: `100%`, `$10-30 per copy` paid to PlanetMath
-- _NB_. This money could then be spent on paid development work (or other things).  If sales are looking good, in particular, revenue could also be re-invested in up-front payments to editors and authors, as well as piecemeal payments to copyeditors.
+- _NB_. This money could then be spent on paid development work (or other things).  If sales are looking good, in particular, revenue could also be re-invested in the form of: up-front payments to editors, royaltees to authors, and well as piecemeal payments to copyeditors.  (The size and style of payments are to be decided later.)
 - Project start date: September, 2013
 
 
@@ -109,19 +109,15 @@ Reflections
 
 The sketch above makes various assumptions that might not be entirely realistic.
 
-1.  It assumes that we're getting most of our early
-content work done on a volunteer basis.  That seems reasonable
-but definitely has its limits.  It might be more realistic to add
-paid content work earlier in the "scaling up" outline.
+1.  It assumes that we're getting most of our early content work done on a volunteer basis.  That seems reasonable but definitely has its limits.  It might be more realistic to add paid content work earlier in the "scaling up" outline.
 
-2. It assumes that we can find teachers and developers willing to
-work for these rates.
+2. It assumes that we can find teachers and developers willing to work for the rates listed.
 
 3. We will hopefully continue to find volunteers who are willing to work for _less_ than these rates.  We will have to consider how volunteers and paid staff will relate.  It's probably safe to assume that volunteers are students or interested in working on student-level research/development projects, so they may consider "publication" to be a valuable reward.
 
 4. It assumes that there is actually a demand for these services.
 
-5. It _does not_ deal with other potential business models, like *paid tutoring*, *print-on-demand publication*, *mathematical consulting*, and *software/systems consulting*.  We should expand the model to include these at some point, and it would probably be necessary if we're going to get to the more highly "scaled" levels of revenue.
+5. It _does not_ deal with other potential business models, like *paid tutoring*, *mathematical consulting*, and *software/systems consulting*.  We should expand the model to include these at some point, and it would probably be necessary if we're going to get to the more highly "scaled" levels of revenue.
 
 Other models to look at
 =======================

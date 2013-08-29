@@ -21,6 +21,7 @@ Here's our pitch:
 
 > $5/month will buy you:
 > - An enhanced homepage, with your own blog and social network integration
+> - Guaranteed **zero** advertising for members (we currently have no advertising, period)
 > - the ability to create private projects and articles on PlanetMath
 > - the ability to have your posts appear on the front page of PlanetMath by default
 > - the ability to vote on development priorities

@@ -35,6 +35,25 @@ Here's our pitch:
 - _NB_. This money could then be spent on paid development work (or other things).
 - Project start date: September, 2013
 
+
+
+PlanetMath - Business Model #3: Books
+=========================================
+
+Here's our pitch:
+
+> We sell printed mathematical texts (including reprints of works whose copyright has expired, and works developed from Creative Commons-licensed materials, including PlanetMath encyclopedia entries).   We're able to offer both print-on-demand, and larger runs of books at a discount, to meet demand.  Many books are continually updated with a tie-in to online exercises and an online community.
+> - Calculus - available soon.
+> - [PlanetMath Outline Series](https://github.com/holtzermann17/planetmath-docs/issues/59) - new volumes to be added in months that follow.
+
+**Key data**
+
+- Projected revenue: `$10-30 per copy sold` 
+- Overhead: `100%`, `$10-30 per copy` paid to PlanetMath
+- _NB_. This money could then be spent on paid development work (or other things).  If sales are looking good, in particular, revenue could also be re-invested in up-front payments to editors and authors, as well as piecemeal payments to copyeditors.
+- Project start date: September, 2013
+
+
 Scaling up
 ==========
 

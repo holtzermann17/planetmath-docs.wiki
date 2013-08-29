@@ -117,7 +117,7 @@ The sketch above makes various assumptions that might not be entirely realistic.
 
 4. It assumes that there is actually a demand for these services.
 
-5. It _does not_ deal with other potential business models, like *paid tutoring*, *mathematical consulting*, and *software/systems consulting*.  We should expand the model to include these at some point, and it would probably be necessary if we're going to get to the more highly "scaled" levels of revenue.
+5. It _does not_ deal with other potential business models, like *paid tutoring*, *mathematical consulting*, and *software/systems consulting and research*.  We should expand the model to include these; it would probably be necessary to do this if we're going to get to the more highly "scaled" levels of revenue.
 
 Other models to look at
 =======================

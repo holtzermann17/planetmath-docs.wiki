@@ -51,7 +51,7 @@ Here's our pitch:
 
 - Projected revenue: `$10-30 per copy sold` 
 - Overhead: `100%`, `$10-30 per copy` paid to PlanetMath
-- _NB_. This money could then be spent on paid development work (or other things).  If sales are looking good, in particular, revenue could also be re-invested in the form of: up-front payments to trusted editors, royalties to authors, and well as piecemeal payments to copyeditors.  (The size and style of payments are to be decided later.)
+- _NB_.  If sales are looking good, revenue could be re-invested in the form of: up-front payments to trusted editors, royalties to authors, and well as piecemeal payments to copyeditors.  (The size and style of payments are TBD.)
 - Project start date: September, 2013
 
 

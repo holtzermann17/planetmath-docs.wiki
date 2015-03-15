@@ -1,0 +1,83 @@
+# Why this format
+
+We don't have much time available (e.g. 1-5 hours per week X 4 people would be a maximal estimate) but nevertheless, small acts can accumulate.  Making a grand plan far in advance doesn't make a lot of sense, but keeping track of routine progress could be encouraging.
+
+Since there are 52 weeks in a year, let's chart what we're doing against a standard card deck, starting with the first week after our March 10th, 2015 meeting at Ace/Luna in NYC.  We're not obliged to do something every week, but the following template will help us define and share progress, and, hopefully, not feel overwhelmed with an unlimited number of tasks.
+
+If it is useful to record todo-lists, we can use an issue tracker for that.  This page is mainly for charting small progress as it happens.
+
+# Q1
+
+# 🂡
+- **Joe** ...
+- **Deyan** ...
+- **Ray** ...
+- **Aaron** ...
+- **Christopher** ...
+# 🂢
+- **Joe** ...
+- **Deyan** ...
+- **Ray** ...
+- **Aaron** ...
+- **Christopher** ...
+# 🂣
+# 🂤
+# 🂥
+# 🂦
+# 🂧
+# 🂨
+# 🂩
+# 🂪
+# 🂫
+# 🂭
+# 🂮 	
+
+# Q2
+
+# 🂱
+# 🂲
+# 🂳
+# 🂴
+# 🂵
+# 🂶
+# 🂷
+# 🂸
+# 🂹
+# 🂺
+# 🂻
+# 🂽
+# 🂾
+
+# Q3
+
+# 🃁
+# 🃂
+# 🃃
+# 🃄
+# 🃅
+# 🃆
+# 🃇
+# 🃈
+# 🃉
+# 🃊
+# 🃋
+# 🃍
+# 🃎
+
+# Q4
+
+# 🃑
+# 🃒
+# 🃓
+# 🃔
+# 🃕
+# 🃖
+# 🃗
+# 🃘
+# 🃙
+# 🃚
+# 🃛
+# 🃝
+# 🃞
+
+# "A year has passed, and all is well with PlanetMath."

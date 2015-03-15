@@ -34,7 +34,7 @@ If it is useful to record todo-lists, we can use an issue tracker for that.  Thi
 # 🂭
 # 🂮 	
 
-# Q2
+# Q2 - June 8th, 2015
 
 # 🂱
 # 🂲
@@ -50,7 +50,7 @@ If it is useful to record todo-lists, we can use an issue tracker for that.  Thi
 # 🂽
 # 🂾
 
-# Q3
+# Q3 - September 7th, 2015
 
 # 🃁
 # 🃂
@@ -66,7 +66,7 @@ If it is useful to record todo-lists, we can use an issue tracker for that.  Thi
 # 🃍
 # 🃎
 
-# Q4
+# Q4 - December 7th, 2015
 
 # 🃑
 # 🃒

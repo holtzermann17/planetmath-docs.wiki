@@ -54,7 +54,7 @@ initial plan of work.  [More here...]
 
 BrightLemon director, Leon Tong, was previously involved with the UK
 government's Year of Maths and has good connections within the British
-mathematics community who may be able to pro bono project oversight --
+mathematics community who will be able to pro bono project oversight --
 as well as some additional content from these earlier projects that
 needs a new home.
 

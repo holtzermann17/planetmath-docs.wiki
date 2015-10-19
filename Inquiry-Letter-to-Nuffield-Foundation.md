@@ -5,9 +5,9 @@ of the PlanetMath.org, Ltd, a US-based 501(c)3 non-profit organisation
 that has been around since the early 2000s.
 
 I am physically based near London, having moved to the UK in 2010 to work on a
-PhD at the Open University closely related to my work on PlanetMath.
+PhD at the Open University.
 My thesis focused on developing new models for peer-supported online
-learning.  I'm now a full time researcher in the Computing Department
+learning, with PlanetMath as a case study.  I'm now a full time researcher in the Computing Department
 at Goldsmiths College, working on an FP7-funded project in the
 emerging field of computational creativity.
 

@@ -52,7 +52,7 @@ estimate.  After a close look at outstanding technical issues and
 a series of discussions they have quoted £79835 to execute the
 initial plan of work.  [More here...]
 
-BrightLemon director, Leon Tong, was previously involved with the UK
+BrightLemon's director, Leon Tong, was previously involved with the UK
 government's Year of Maths and has good connections within the British
 mathematics community who will be able to pro bono project oversight --
 as well as some additional content from these earlier projects that
